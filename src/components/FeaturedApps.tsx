@@ -27,32 +27,11 @@ export const FeaturedApps = () => {
           link="https://godlyai.org/Crypto"
         />
         <AppCard
-          title="Monte Carlo PI"
-          description="Explore the mathematical concept of PI through interactive Monte Carlo simulation."
-          image="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d"
-          gradient="bg-gradient-to-br from-card-purple to-card-pink"
-          link="https://godlyai.org/monte"
-        />
-        <AppCard
-          title="Game of Life"
-          description="Experience Conway's Game of Life, a fascinating cellular automaton simulation that demonstrates emergent behavior."
-          image="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5"
-          gradient="bg-gradient-to-br from-card-purple to-card-blue"
-          link="https://godlyai.org/life"
-        />
-        <AppCard
           title="Bible Answer AI"
           description="Discover and explore Bible verses with AI-powered insights and recommendations."
           image="https://images.unsplash.com/photo-1615729947596-a598e5de0ab3"
           gradient="bg-gradient-to-br from-card-purple to-card-pink"
           link="https://euphonious-sorbet-49e630.netlify.app/"
-        />
-        <AppCard
-          title="Space Invaders"
-          description="Experience the classic arcade game reimagined with modern AI-built gameplay."
-          image="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"
-          gradient="bg-gradient-to-br from-card-purple to-card-blue"
-          link="https://godlyai.org/space"
         />
         <AppCard
           title="Sudoku Master"
@@ -83,13 +62,6 @@ export const FeaturedApps = () => {
           link="https://godlyai.org/medical"
         />
         <AppCard
-          title="Speaking Slot Machine"
-          description="Experience a fun voice-interactive slot machine game with AI-generated responses."
-          image="https://images.unsplash.com/photo-1485827404703-89b55fcc595e"
-          gradient="bg-gradient-to-br from-card-purple to-card-blue"
-          link="https://godlyai.org/slots"
-        />
-        <AppCard
           title="AI Word Search"
           description="Challenge yourself with AI-generated word search puzzles that adapt to your skill level."
           image="https://images.unsplash.com/photo-1461749280684-dccba630e2f6"
@@ -102,13 +74,6 @@ export const FeaturedApps = () => {
           image="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d"
           gradient="bg-gradient-to-br from-card-yellow to-card-purple"
           link="https://godlyai.org/number"
-        />
-        <AppCard
-          title="Tetris"
-          description="Classic Tetris game reimagined with modern AI-powered features and responsive design."
-          image="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"
-          gradient="bg-gradient-to-br from-card-blue to-card-purple"
-          link="https://godlyai.org/tetris"
         />
       </div>
     </div>
